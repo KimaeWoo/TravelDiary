@@ -1,0 +1,202 @@
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <ImageView
+        android:id="@+id/map_image"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitXY"
+        android:src="@drawable/map_padding"
+        app:layout_constraintTop_toBottomOf="@id/user_name"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/user_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:fontFamily="@font/font"
+        android:singleLine="true"
+        android:text="어디로?"
+        android:textColor="#ffd700"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/region_text1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font"
+        android:gravity="center"
+        android:text="강원도"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/map_image"
+        app:layout_constraintEnd_toEndOf="@+id/map_image"
+        app:layout_constraintTop_toTopOf="@+id/map_image"
+        app:layout_constraintBottom_toBottomOf="@+id/map_image"
+        app:layout_constraintVertical_bias="0.2"
+        app:layout_constraintHorizontal_bias="0.75"/>
+
+    <TextView
+        android:id="@+id/region_text2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font"
+        android:gravity="center"
+        android:text="경기도"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/map_image"
+        app:layout_constraintEnd_toEndOf="@+id/map_image"
+        app:layout_constraintTop_toTopOf="@+id/map_image"
+        app:layout_constraintBottom_toBottomOf="@+id/map_image"
+        app:layout_constraintVertical_bias="0.23"
+        app:layout_constraintHorizontal_bias="0.43" />
+
+    <TextView
+        android:id="@+id/region_text3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font"
+        android:gravity="center"
+        android:text="충청북도"
+        android:textColor="#000000"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/map_image"
+        app:layout_constraintEnd_toEndOf="@+id/map_image"
+        app:layout_constraintTop_toTopOf="@+id/map_image"
+        app:layout_constraintBottom_toBottomOf="@+id/map_image"
+        app:layout_constraintVertical_bias="0.32"
+        app:layout_constraintHorizontal_bias="0.62" />
+
+    <TextView
+        android:id="@+id/region_text4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font"
+        android:gravity="center"
+        android:text="충청남도"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/map_image"
+        app:layout_constraintEnd_toEndOf="@+id/map_image"
+        app:layout_constraintTop_toTopOf="@+id/map_image"
+        app:layout_constraintBottom_toBottomOf="@+id/map_image"
+        app:layout_constraintVertical_bias="0.4"
+        app:layout_constraintHorizontal_bias="0.3" />
+
+    <TextView
+        android:id="@+id/region_text5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font"
+        android:gravity="center"
+        android:text="경상북도"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/map_image"
+        app:layout_constraintEnd_toEndOf="@+id/map_image"
+        app:layout_constraintTop_toTopOf="@+id/map_image"
+        app:layout_constraintBottom_toBottomOf="@+id/map_image"
+        app:layout_constraintVertical_bias="0.45"
+        app:layout_constraintHorizontal_bias="0.85" />
+
+    <TextView
+        android:id="@+id/region_text6"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font"
+        android:gravity="center"
+        android:text="경상남도"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/map_image"
+        app:layout_constraintEnd_toEndOf="@+id/map_image"
+        app:layout_constraintTop_toTopOf="@+id/map_image"
+        app:layout_constraintBottom_toBottomOf="@+id/map_image"
+        app:layout_constraintVertical_bias="0.62"
+        app:layout_constraintHorizontal_bias="0.7" />
+
+    <TextView
+        android:id="@+id/region_text7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font"
+        android:gravity="center"
+        android:text="전라북도"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/map_image"
+        app:layout_constraintEnd_toEndOf="@+id/map_image"
+        app:layout_constraintTop_toTopOf="@+id/map_image"
+        app:layout_constraintBottom_toBottomOf="@+id/map_image"
+        app:layout_constraintVertical_bias="0.54"
+        app:layout_constraintHorizontal_bias="0.35" />
+
+    <TextView
+        android:id="@+id/region_text8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font"
+        android:gravity="center"
+        android:text="전라남도"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/map_image"
+        app:layout_constraintEnd_toEndOf="@+id/map_image"
+        app:layout_constraintTop_toTopOf="@+id/map_image"
+        app:layout_constraintBottom_toBottomOf="@+id/map_image"
+        app:layout_constraintVertical_bias="0.65"
+        app:layout_constraintHorizontal_bias="0.25" />
+
+    <TextView
+        android:id="@+id/region_text9"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/font"
+        android:gravity="center"
+        android:text="제주도"
+        android:textColor="#000000"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="@+id/map_image"
+        app:layout_constraintEnd_toEndOf="@+id/map_image"
+        app:layout_constraintTop_toTopOf="@+id/map_image"
+        app:layout_constraintBottom_toBottomOf="@+id/map_image"
+        app:layout_constraintVertical_bias="0.945"
+        app:layout_constraintHorizontal_bias="0.1" />
+
+    <com.example.traveldiary.CustomMapView
+        android:id="@+id/custom_map_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:adjustViewBounds="true"
+        android:scaleType="fitXY"
+        android:src="@drawable/map_padding"
+        app:layout_constraintTop_toBottomOf="@id/user_name"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

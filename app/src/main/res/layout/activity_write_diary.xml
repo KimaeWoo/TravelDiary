@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <!-- 헤더 추가 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="여행 일기 작성"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:layout_marginBottom="24dp" />
+
+        <!-- 지역 섹션 스타일 개선 -->
+        <TextView
+            android:id="@+id/region_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="지역"
+            android:textColor="#2E7D32"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:text="세부 지역을 입력하세요"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <!-- EditText 스타일 개선 -->
+        <EditText
+            android:id="@+id/sub_region_edit_text"
+            android:hint="세부 지역을 입력하세요"
+            android:textColor="#333333"
+            android:textColorHint="#999999"
+            android:background="@drawable/input_background"
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="16dp"
+            android:inputType="text"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+        <!-- 날짜 섹션 스타일 개선 -->
+        <TextView
+            android:id="@+id/date_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="날짜"
+            android:textColor="#2E7D32"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- 기분 입력 -->
+        <TextView
+            android:text="기분을 입력하세요"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/mood_edit_text"
+            android:hint="기분을 입력하세요"
+            android:textColor="#333333"
+            android:textColorHint="#999999"
+            android:background="@drawable/input_background"
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="16dp"
+            android:inputType="text"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+        <!-- 날씨 입력 -->
+        <TextView
+            android:text="날씨를 입력하세요"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/weather_edit_text"
+            android:hint="날씨를 입력하세요"
+            android:textColor="#333333"
+            android:textColorHint="#999999"
+            android:background="@drawable/input_background"
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="16dp"
+            android:inputType="text"
+            android:maxLines="1"
+            android:ellipsize="end"/>
+
+        <!-- 이미지 선택 RecyclerView와 추가 버튼 -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/image_recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- 버튼 스타일 개선 -->
+        <Button
+            android:id="@+id/add_image_button"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="이미지 추가"
+            android:textColor="#4CAF50"
+            android:background="@drawable/button_outline_background"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- 일기 내용 입력란 스타일 개선 -->
+        <TextView
+            android:text="일기 내용"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/content_line1"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="일기 첫 번째 줄"
+            android:textColorHint="#999999"
+            android:textColor="#333333"
+            android:background="@drawable/input_background"
+            android:padding="16dp"
+            android:layout_marginBottom="8dp"
+            android:inputType="text"
+            android:maxLines="1"
+            android:ellipsize="end"/>
+
+        <EditText
+            android:id="@+id/content_line2"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="일기 두 번째 줄"
+            android:textColorHint="#999999"
+            android:textColor="#333333"
+            android:background="@drawable/input_background"
+            android:padding="16dp"
+            android:layout_marginBottom="8dp"
+            android:inputType="text"
+            android:maxLines="1"
+            android:ellipsize="end"/>
+
+        <EditText
+            android:id="@+id/content_line3"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint="일기 세 번째 줄"
+            android:textColorHint="#999999"
+            android:textColor="#333333"
+            android:background="@drawable/input_background"
+            android:padding="16dp"
+            android:layout_marginBottom="24dp"
+            android:inputType="text"
+            android:maxLines="1"
+            android:ellipsize="end"/>
+
+        <!-- 작성 완료 버튼 스타일 개선 -->
+        <Button
+            android:id="@+id/submit_button"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/button_background"
+            android:textColor="#FFFFFF"
+            android:text="작성 완료"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>

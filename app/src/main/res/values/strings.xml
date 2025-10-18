@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TravelDiary</string>
+    <string name="user_map_format">%1$s의 9도 맵</string>
+    <string name="login">로그인</string>
+    <string name="enter_password">비밀번호 입력</string>
+    <string name="login_button">로그인</string>
+    <string name="view_user_info">저장된 사용자 정보 보기</string>
+    <string name="enter_username">사용자 이름 입력</string>
+    <string name="next">다음</string>
+    <string name="confirm_password">비밀번호 확인</string>
+    <string name="confirm">확인</string>
+    <string name="back">뒤로</string>
+    <string name="password_mismatch">비밀번호가 일치하지 않습니다.</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
